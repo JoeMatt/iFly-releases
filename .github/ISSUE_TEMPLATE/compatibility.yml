@@ -1,0 +1,17 @@
+name: Game compatibility
+description: Report a game that behaves incorrectly
+body:
+  - type: textarea
+    id: setup
+    attributes:
+      label: "Test setup"
+      description: "Provide the game title, region, core version, platform, and steps to reproduce. Do not attach game or BIOS files."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Observed behavior"
+      description: "Include the steps that produce this result and what you expected."
+    validations:
+      required: true
